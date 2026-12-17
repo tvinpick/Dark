@@ -1,0 +1,13 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+
+[deps]
+
+source_file="res://assets/cape.png"
+
+[params]
+
+compress/mode=0
+mipmaps/generate=true

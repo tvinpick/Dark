@@ -1,0 +1,47 @@
+[
+ [
+  "idle",
+  "sword and shield idle (4).fbx",
+  2.5
+ ],
+ [
+  "walk",
+  "sword and shield walk.fbx",
+  1.1
+ ],
+ [
+  "run",
+  "sword and shield run.fbx",
+  0.7
+ ],
+ [
+  "slash1",
+  "sword and shield slash.fbx",
+  1.5
+ ],
+ [
+  "slash2",
+  "sword and shield slash (3).fbx",
+  1.567
+ ],
+ [
+  "slash3",
+  "sword and shield attack (4).fbx",
+  1.0
+ ],
+ [
+  "heavy",
+  "sword and shield attack (3).fbx (root motion on Root bone)",
+  1.733
+ ],
+ [
+  "drink",
+  "Drinking.fbx 2.0-5.75 s, left arm/spine/head; sword arm and legs from idle (4)",
+  3.75
+ ],
+ [
+  "death",
+  "sword and shield death (2).fbx",
+  3.9
+ ]
+]
